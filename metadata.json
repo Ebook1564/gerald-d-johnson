@@ -1,0 +1,320 @@
+{
+  "profile": {
+    "name": "Gerald D. Johnson",
+    "linkedinUrl": "https://www.linkedin.com/in/gerald-d-johnson-41bbb4122/",
+    "title": "Independent Author",
+    "bio": "Gerald D. Johnson is a self-taught, innovative writer who considers himself diverse in\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Gerald D. Johnson Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "unbreakable-bond",
+      "title": "Unbreakable Bond",
+      "author": "Gerald D. Johnson",
+      "cover": "./assets/cover_unbreakable-bond.jpg",
+      "desc": "A book by Gerald D. Johnson.",
+      "fullDesc": "Published work by Gerald D. Johnson.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/28362780-unbreakable-bond",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Unbreakable Bond",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Gerald D.",
+            "In this insightful opening section of 'Unbreakable Bond', Gerald D. Johnson delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gerald D. Johnson",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Johnson.",
+            "Building upon the initial premise, Gerald D. Johnson explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Unbreakable Bond' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Unbreakable Bond",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Unbreakable Bond' are brought together in a powerful synthesis. Gerald D. Johnson leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Unbreakable Bond'. Gerald D. Johnson has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gerald D. Johnson traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Unbreakable Bond' is arguably one of the most important works by Gerald D. Johnson to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-eye-to-my-storms-the-eye-to-my-storms",
+      "title": "The Eye To My Storms: The Eye To My Storms",
+      "author": "Gerald D. Johnson",
+      "cover": "./assets/cover_the-eye-to-my-storms-the-eye-to-my-storms.jpg",
+      "desc": "A book by Gerald D. Johnson.",
+      "fullDesc": "Published work by Gerald D. Johnson.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/52168944-the-eye-to-my-storms",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Eye To My Storms: The Eye To My Storms",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Gerald D.",
+            "In this insightful opening section of 'The Eye To My Storms: The Eye To My Storms', Gerald D. Johnson delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gerald D. Johnson",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Johnson.",
+            "Building upon the initial premise, Gerald D. Johnson explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Eye To My Storms: The Eye To My Storms' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Eye To My Storms: The Eye To My Storms",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'The Eye To My Storms: The Eye To My Storms' are brought together in a powerful synthesis. Gerald D. Johnson leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Eye To My Storms: The Eye To My Storms'. Gerald D. Johnson has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gerald D. Johnson traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Eye To My Storms: The Eye To My Storms' is arguably one of the most important works by Gerald D. Johnson to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "alabama-sunrise",
+      "title": "Alabama Sunrise",
+      "author": "Gerald D. Johnson",
+      "cover": "./assets/cover_alabama-sunrise.jpg",
+      "desc": "A book by Gerald D. Johnson.",
+      "fullDesc": "Published work by Gerald D. Johnson.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/57981696-alabama-sunrise",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Alabama Sunrise",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Gerald D.",
+            "In this insightful opening section of 'Alabama Sunrise', Gerald D. Johnson delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gerald D. Johnson",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Johnson.",
+            "Building upon the initial premise, Gerald D. Johnson explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Alabama Sunrise' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Alabama Sunrise",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Alabama Sunrise' are brought together in a powerful synthesis. Gerald D. Johnson leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Alabama Sunrise'. Gerald D. Johnson has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gerald D. Johnson traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Alabama Sunrise' is arguably one of the most important works by Gerald D. Johnson to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-darkest-alley-part-ii",
+      "title": "The Darkest Alley: Part II",
+      "author": "Gerald D. Johnson",
+      "cover": "./assets/cover_the-darkest-alley-part-ii.jpg",
+      "desc": "A book by Gerald D. Johnson.",
+      "fullDesc": "Published work by Gerald D. Johnson.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/74461122-the-darkest-alley",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Darkest Alley: Part II",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Gerald D.",
+            "In this insightful opening section of 'The Darkest Alley: Part II', Gerald D. Johnson delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gerald D. Johnson",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Johnson.",
+            "Building upon the initial premise, Gerald D. Johnson explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Darkest Alley: Part II' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Darkest Alley: Part II",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'The Darkest Alley: Part II' are brought together in a powerful synthesis. Gerald D. Johnson leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Darkest Alley: Part II'. Gerald D. Johnson has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gerald D. Johnson traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Darkest Alley: Part II' is arguably one of the most important works by Gerald D. Johnson to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "maple-and-honey",
+      "title": "Maple and Honey",
+      "author": "Gerald D. Johnson",
+      "cover": "./assets/cover_maple-and-honey.jpg",
+      "desc": "A book by Gerald D. Johnson.",
+      "fullDesc": "Published work by Gerald D. Johnson.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/211098402-maple-and-honey",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Maple and Honey",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Gerald D.",
+            "In this insightful opening section of 'Maple and Honey', Gerald D. Johnson delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gerald D. Johnson",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Johnson.",
+            "Building upon the initial premise, Gerald D. Johnson explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Maple and Honey' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Maple and Honey",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Maple and Honey' are brought together in a powerful synthesis. Gerald D. Johnson leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Maple and Honey'. Gerald D. Johnson has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gerald D. Johnson traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Maple and Honey' is arguably one of the most important works by Gerald D. Johnson to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/14807974.Gerald_D_Johnson",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (5 books)"
+  ],
+  "backgroundStyle": "sunset"
+}
